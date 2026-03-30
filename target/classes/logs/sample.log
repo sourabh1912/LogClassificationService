@@ -1,0 +1,23 @@
+2025-03-29 09:00:01.123 INFO  com.example.app.Application - Starting application pid=4412 profile=prod
+2025-03-29 09:00:01.456 DEBUG com.example.app.Config - Loaded configuration from application.properties keys=42
+2025-03-29 09:00:02.001 WARN  com.example.cache.CacheService - Cache miss for key user:42; falling back to database
+2025-03-29 09:00:02.100 INFO  com.example.db.ConnectionPool - Acquired connection from pool active=3 max=20
+2025-03-29 09:00:03.200 ERROR com.example.api.PaymentController - Payment gateway timeout after 30s txn=tx-9001
+2025-03-29 09:00:03.201 WARN  com.example.api.PaymentController - Retrying payment idempotency-key=abc-123 attempt=1/3
+2025-03-29 09:00:03.450 ERROR com.example.billing.StripeClient - Stripe API error: card_declined code=card_declined request_id=req_7fz
+2025-03-29 09:00:04.120 ERROR com.example.security.AuthFilter - 401 Unauthorized: invalid JWT signature path=/api/orders
+2025-03-29 09:00:04.300 ERROR com.example.api.OrderController - Validation failed: invalid payload for field shipping.address.zip (expected 5 digits)
+2025-03-29 09:00:04.500 ERROR com.example.worker.JobRunner - Job batch-7 failed: java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:288)
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:314)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:123)
+2025-03-29 09:00:04.900 ERROR com.example.repo.UserRepository - SQLException: connection pool exhausted after 5000ms waiting for connection
+2025-03-29 09:00:05.010 ERROR com.example.repo.UserRepository - Caused by: java.sql.SQLTransientConnectionException: HikariPool - Connection is not available
+2025-03-29 09:00:05.100 ERROR com.example.service.ReportService - NullPointerException while building report templateId=null
+2025-03-29 09:00:05.200 ERROR com.example.edge.LegacyAdapter - ERROR downstream: unknown vendor code 0xDEAD - please escalate
+2025-03-29 09:00:05.300 WARN  com.example.metrics.RateLimiter - Throttling client ip=203.0.113.10 burst exceeded
+2025-03-29 09:00:05.400 INFO  com.example.metrics.Metrics - request_count=1200 error_rate=0.02
+2025-03-29 09:00:05.500 WARNING org.example.LegacyLib - Deprecated API usage detected caller=com.example.legacy.LegacyJob
+2025-03-29 09:00:05.600 ERROR com.example.net.ProxyClient - Connection refused: getsockopt connecting to 10.0.0.99:443
+2025-03-29 09:00:06.000 TRACE com.example.trace.TraceFilter - Entering filter chain path=/health
+2025-03-29 09:00:06.050 INFO  com.example.app.Application - Shutdown complete uptime=4s

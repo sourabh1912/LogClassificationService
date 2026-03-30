@@ -1,0 +1,8 @@
+com\example\logclassifier\model\ClassificationSummary.class
+com\example\logclassifier\model\ErrorCategory.class
+com\example\logclassifier\web\LogClassificationController.class
+com\example\logclassifier\model\LogLevel.class
+com\example\logclassifier\LogClassifierApplication.class
+com\example\logclassifier\service\LogClassificationService.class
+com\example\logclassifier\model\ClassifiedLine.class
+com\example\logclassifier\service\LogClassificationService$CategoryRule.class
